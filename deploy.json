@@ -131,17 +131,6 @@
    }
   },
   {
-   "id": "rasa",
-   "name": "RASA Lab website",
-   "branch": "master",
-   "state": "behind",
-   "live": "c97b9b7",
-   "live_since": "15 Oct 2026, 18:42 IST",
-   "latest": "81dfb53",
-   "paused": false,
-   "last": null
-  },
-  {
    "id": "pi-deploy",
    "name": "This deployer",
    "branch": "rpi",
