@@ -145,16 +145,16 @@
    "id": "pi-deploy",
    "name": "This deployer",
    "branch": "rpi",
-   "state": "deploying",
-   "live": "fed07b6",
-   "live_since": "05 Nov 2026, 21:22 IST",
+   "state": "live",
+   "live": "09f0c99",
+   "live_since": "29 Nov 2026, 21:04 IST",
    "latest": "09f0c99",
    "paused": false,
    "last": {
     "result": "live",
-    "commit": "fed07b6",
+    "commit": "09f0c99",
     "stage": null,
-    "at": "05 Nov 2026, 21:22 IST"
+    "at": "29 Nov 2026, 21:04 IST"
    }
   }
  ]
